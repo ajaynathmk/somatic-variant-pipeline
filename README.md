@@ -65,7 +65,7 @@ Reference genome: `Homo_sapiens.GRCh38.dna.chromosome.5` (Ensembl release 105)
 ### Step 1 — Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/somatic-variant-pipeline.git
+git clone https://github.com/ajaynathmk/somatic-variant-pipeline.git
 cd somatic-variant-pipeline
 ```
 
